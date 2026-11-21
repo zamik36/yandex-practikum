@@ -1,0 +1,51 @@
+{
+  "baseline": {
+    "final_iteration": 1000,
+    "final_mean_reward": 1373.4681396484375,
+    "training_seconds": 1405,
+    "successes": 10,
+    "episodes": 10,
+    "grasps": 10,
+    "inference_mean_reward_default_weights": 1512.998,
+    "last50_mean": 1385.8005810546874,
+    "previous50_mean": 1387.602783203125,
+    "last50_std": 16.709295884328377,
+    "component_last50_means": {
+      "Episode/box_target": 0.6790530920028687,
+      "Episode/gripper_box": 0.8805882704257965,
+      "Episode/no_floor_collision": 0.987227064371109,
+      "Episode/out_of_bounds": 1.4892578356011655e-05,
+      "Episode/robot_target_qpos": 0.39795478522777555
+    }
+  },
+  "box_target_zero": {
+    "final_iteration": 1000,
+    "final_mean_reward": 616.4193725585938,
+    "training_seconds": 1491,
+    "successes": 0,
+    "episodes": 10,
+    "grasps": 0,
+    "inference_mean_reward_default_weights": 664.2790000000001,
+    "last50_mean": 615.5756359863282,
+    "previous50_mean": 615.1002026367188,
+    "last50_std": 2.306815269354049,
+    "component_last50_means": {
+      "Episode/box_target": 0.04310300916433334,
+      "Episode/gripper_box": 0.9234500443935394,
+      "Episode/no_floor_collision": 0.9963496243953704,
+      "Episode/out_of_bounds": 3.662109429569682e-07,
+      "Episode/robot_target_qpos": 0.5102342849969864
+    }
+  },
+  "preregistered_criteria": {
+    "mean_reward_upper_bound": 1098.77451171875,
+    "successes_upper_bound": 3
+  },
+  "reward_prediction_confirmed": true,
+  "sr_prediction_confirmed": true,
+  "conclusion": "confirmed",
+  "reward_delta": -757.0487670898438,
+  "reward_delta_percent": -55.11949969830559,
+  "sr_delta_percentage_points": -100,
+  "time_delta_seconds": 86
+}

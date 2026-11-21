@@ -1,0 +1,592 @@
+{
+  "files": [
+    {
+      "path": "assets/readings/observations.md",
+      "source_path": "observations.md",
+      "size_bytes": 9530,
+      "sha256": "246abccc3c460558828d10e7ab276afd404e2845f8aa7c1de833207fe56c2839"
+    },
+    {
+      "path": "assets/readings/experiment_summary.md",
+      "source_path": "reports/experiment_summary.md",
+      "size_bytes": 6616,
+      "sha256": "5663bc665098257823f598e0f2dec4028cc63e11368ca5ffbf20cc22dd72acb1"
+    },
+    {
+      "path": "assets/images/experiment_summary.png",
+      "source_path": "reports/experiment_summary.png",
+      "size_bytes": 78732,
+      "sha256": "07e4270b6d79ab2d764d79a653187d778c0d8bfa6de3f7b7d1dbe6a02dd09383"
+    },
+    {
+      "path": "training/analysis/box_target_zero/analyze.py",
+      "source_path": "reports/box_target_zero/analyze.py",
+      "size_bytes": 6156,
+      "sha256": "3c6d6497e9eaf40728839650d97a932ad53b29875029387291f9658ce76d8693"
+    },
+    {
+      "path": "training/analysis/box_target_zero/baseline_curve.csv",
+      "source_path": "reports/box_target_zero/baseline_curve.csv",
+      "size_bytes": 41482,
+      "sha256": "ff71a77972871e1319726ea0893f481a77c4514e58b7ffeb123433a7ce3fed9a"
+    },
+    {
+      "path": "training/analysis/box_target_zero/baseline_episodes.csv",
+      "source_path": "reports/box_target_zero/baseline_episodes.csv",
+      "size_bytes": 280,
+      "sha256": "0a956d9ef59a2fcc294d9b07515e274b7c02a9a7adee7dc75cd09b6d3f080ee6"
+    },
+    {
+      "path": "training/analysis/box_target_zero/box_target_zero_curve.csv",
+      "source_path": "reports/box_target_zero/box_target_zero_curve.csv",
+      "size_bytes": 41189,
+      "sha256": "655cd20fa07533565803a2befa7eb9140cf923743fc49552f70550f72af15f19"
+    },
+    {
+      "path": "training/analysis/box_target_zero/box_target_zero_episodes.csv",
+      "source_path": "reports/box_target_zero/box_target_zero_episodes.csv",
+      "size_bytes": 273,
+      "sha256": "f45d8bd06d45ec93c271c1bdb8c28e8e7c1d604eee548cce4d045f5c0e92b341"
+    },
+    {
+      "path": "training/analysis/box_target_zero/default_env_config.json",
+      "source_path": "reports/box_target_zero/default_env_config.json",
+      "size_bytes": 328,
+      "sha256": "a8ff51927d645e71ab4757b24ceca0f2cc3561481ca2f8d591c044c246f2c0aa"
+    },
+    {
+      "path": "training/analysis/box_target_zero/environment.json",
+      "source_path": "reports/box_target_zero/environment.json",
+      "size_bytes": 145,
+      "sha256": "b926bb04c775d36fe8e41913d017d327f8d61f9a8ad142267686063bee0f0ea0"
+    },
+    {
+      "path": "assets/readings/box_target_zero/hypothesis.md",
+      "source_path": "reports/box_target_zero/hypothesis.md",
+      "size_bytes": 4880,
+      "sha256": "92c0a04b95c564b7f32b76a84681cd47c8ed94535380342f18d43fa3d355e6be"
+    },
+    {
+      "path": "assets/images/box_target_zero/learning_comparison.png",
+      "source_path": "reports/box_target_zero/learning_comparison.png",
+      "size_bytes": 119921,
+      "sha256": "4745050887e238658464abdcb4b3b0921c62dd0b419c17859a79037ac11b3d41"
+    },
+    {
+      "path": "training/analysis/box_target_zero/metrics.json",
+      "source_path": "reports/box_target_zero/metrics.json",
+      "size_bytes": 1698,
+      "sha256": "8c9d00d8e970c25be4eb336e5a50bf07a4f48b044330bc1ff771fadd4244e652"
+    },
+    {
+      "path": "training/analysis/box_target_zero/preregistration.json",
+      "source_path": "reports/box_target_zero/preregistration.json",
+      "size_bytes": 463,
+      "sha256": "e05d72c4294c6d8f74618e4b994260c869deee48fecf6abd1a8017b7b09fe587"
+    },
+    {
+      "path": "training/analysis/box_target_zero/progress.json",
+      "source_path": "reports/box_target_zero/progress.json",
+      "size_bytes": 77,
+      "sha256": "c6a800642a4655a64201dc6aed52588978cf9b78931d629683c68ab33fb17b42"
+    },
+    {
+      "path": "assets/readings/box_target_zero/report.md",
+      "source_path": "reports/box_target_zero/report.md",
+      "size_bytes": 12445,
+      "sha256": "512319cf561c9ed3a9baf3e07696874e78c7d295d845b691108f716a762995f3"
+    },
+    {
+      "path": "assets/images/box_target_zero/reward_vs_success.png",
+      "source_path": "reports/box_target_zero/reward_vs_success.png",
+      "size_bytes": 52006,
+      "sha256": "819b88a99e43d0504001b93e885db1b5b0be82df554c4b934710eb5f5010a0d6"
+    },
+    {
+      "path": "training/analysis/box_target_zero/run_experiment.py",
+      "source_path": "reports/box_target_zero/run_experiment.py",
+      "size_bytes": 4449,
+      "sha256": "1d108fc6ded67a657e56faae085222e55670d4cac6864f7de97d47ea6181080a"
+    },
+    {
+      "path": "training/analysis/box_target_zero/train_original.py",
+      "source_path": "reports/box_target_zero/train_original.py",
+      "size_bytes": 5144,
+      "sha256": "4d48a14fa57649a8636450130fae177e61f6f5ae95ffb706ddb1616a2376baba"
+    },
+    {
+      "path": "training/analysis/reward_comparison/analyze.py",
+      "source_path": "reports/reward_comparison/analyze.py",
+      "size_bytes": 5495,
+      "sha256": "562c8bd84ffa634abb00fcc315f00ac1ddc767bb8ce51c8b4dcaf88d29884f49"
+    },
+    {
+      "path": "training/analysis/reward_comparison/baseline_curve.csv",
+      "source_path": "reports/reward_comparison/baseline_curve.csv",
+      "size_bytes": 41482,
+      "sha256": "ff71a77972871e1319726ea0893f481a77c4514e58b7ffeb123433a7ce3fed9a"
+    },
+    {
+      "path": "training/analysis/reward_comparison/baseline_episodes.csv",
+      "source_path": "reports/reward_comparison/baseline_episodes.csv",
+      "size_bytes": 280,
+      "sha256": "0a956d9ef59a2fcc294d9b07515e274b7c02a9a7adee7dc75cd09b6d3f080ee6"
+    },
+    {
+      "path": "training/analysis/reward_comparison/box_target_strong_curve.csv",
+      "source_path": "reports/reward_comparison/box_target_strong_curve.csv",
+      "size_bytes": 41171,
+      "sha256": "ffa6b111c4ebeeca6156524bb3e84a10efcb56a35b81a3ae6c94c957d8be3dc9"
+    },
+    {
+      "path": "training/analysis/reward_comparison/box_target_strong_episodes.csv",
+      "source_path": "reports/reward_comparison/box_target_strong_episodes.csv",
+      "size_bytes": 273,
+      "sha256": "2560ae58a76ce65b56f773b81e0d90ea9eca0c409ee7e8fc3d70a892de8af451"
+    },
+    {
+      "path": "assets/readings/reward_comparison/comparison.md",
+      "source_path": "reports/reward_comparison/comparison.md",
+      "size_bytes": 13926,
+      "sha256": "bc9d17de523ee657dd71a4f5b69318d7f15f84d05898a317bbf3bc542472e3f6"
+    },
+    {
+      "path": "training/analysis/reward_comparison/default_env_config.json",
+      "source_path": "reports/reward_comparison/default_env_config.json",
+      "size_bytes": 329,
+      "sha256": "0f60e9bfc667f1b1601501c9d0156c40a2a753d64ed6e3cd037921e3b65ad939"
+    },
+    {
+      "path": "training/analysis/reward_comparison/environment.json",
+      "source_path": "reports/reward_comparison/environment.json",
+      "size_bytes": 145,
+      "sha256": "b926bb04c775d36fe8e41913d017d327f8d61f9a8ad142267686063bee0f0ea0"
+    },
+    {
+      "path": "assets/images/reward_comparison/learning_comparison.png",
+      "source_path": "reports/reward_comparison/learning_comparison.png",
+      "size_bytes": 117036,
+      "sha256": "aafd929d88331972ae1b8b4fe7676047d11f656e89f3f02a130526efe023afcf"
+    },
+    {
+      "path": "training/analysis/reward_comparison/metrics.json",
+      "source_path": "reports/reward_comparison/metrics.json",
+      "size_bytes": 2491,
+      "sha256": "205530c3a5326daa2cf97396de480133047b02f1e4e36f85b1da04ac2244c4ba"
+    },
+    {
+      "path": "training/analysis/reward_comparison/progress.json",
+      "source_path": "reports/reward_comparison/progress.json",
+      "size_bytes": 81,
+      "sha256": "2870d22f1eb926207208601906d3ca5bfb226d57d85731ab228e3d3109037f4a"
+    },
+    {
+      "path": "training/analysis/reward_comparison/qpos_strong_curve.csv",
+      "source_path": "reports/reward_comparison/qpos_strong_curve.csv",
+      "size_bytes": 39558,
+      "sha256": "67b62b9d696ef0b92fce1f4a30d879d10767662d18e4d128a3fb7b36463a9d8b"
+    },
+    {
+      "path": "training/analysis/reward_comparison/qpos_strong_episodes.csv",
+      "source_path": "reports/reward_comparison/qpos_strong_episodes.csv",
+      "size_bytes": 274,
+      "sha256": "23975d355becbe8ef70e217eb62f828fa7349abd0b5fdaf8fba3df99ea1c50e0"
+    },
+    {
+      "path": "assets/images/reward_comparison/reward_vs_success.png",
+      "source_path": "reports/reward_comparison/reward_vs_success.png",
+      "size_bytes": 63168,
+      "sha256": "e1c64e0d30cf6f9c9394c1ebf7f52d39098e6dd354faa63332673fe863a6344a"
+    },
+    {
+      "path": "training/analysis/reward_comparison/run_experiments.py",
+      "source_path": "reports/reward_comparison/run_experiments.py",
+      "size_bytes": 4584,
+      "sha256": "a22f99225fb66dbff4d11c256c857ba69911f27f252f52b7964161776d2d8546"
+    },
+    {
+      "path": "training/analysis/reward_comparison/train_original.py",
+      "source_path": "reports/reward_comparison/train_original.py",
+      "size_bytes": 5144,
+      "sha256": "4d48a14fa57649a8636450130fae177e61f6f5ae95ffb706ddb1616a2376baba"
+    },
+    {
+      "path": "training/analysis/scale_comparison/analyze.py",
+      "source_path": "reports/scale_comparison/analyze.py",
+      "size_bytes": 4741,
+      "sha256": "1d4f8df6bad0c9d25e3e85bf74c2a4056880ed83b623c0ee67fb2f7e50bb749e"
+    },
+    {
+      "path": "training/analysis/scale_comparison/baseline_curve.csv",
+      "source_path": "reports/scale_comparison/baseline_curve.csv",
+      "size_bytes": 41482,
+      "sha256": "ff71a77972871e1319726ea0893f481a77c4514e58b7ffeb123433a7ce3fed9a"
+    },
+    {
+      "path": "training/analysis/scale_comparison/baseline_episodes.csv",
+      "source_path": "reports/scale_comparison/baseline_episodes.csv",
+      "size_bytes": 264,
+      "sha256": "23547eb689d247dc2f466f9ff02aefe3ac295c1b6c47c47c7370839dc33a8164"
+    },
+    {
+      "path": "assets/readings/scale_comparison/comparison.md",
+      "source_path": "reports/scale_comparison/comparison.md",
+      "size_bytes": 9060,
+      "sha256": "45bce8e6fdc62640808e2ab19622a2131564303783a0b4200f6dcd254c9bbddf"
+    },
+    {
+      "path": "training/analysis/scale_comparison/environment.json",
+      "source_path": "reports/scale_comparison/environment.json",
+      "size_bytes": 145,
+      "sha256": "b926bb04c775d36fe8e41913d017d327f8d61f9a8ad142267686063bee0f0ea0"
+    },
+    {
+      "path": "assets/images/scale_comparison/learning_comparison.png",
+      "source_path": "reports/scale_comparison/learning_comparison.png",
+      "size_bytes": 132028,
+      "sha256": "7c2987664e69008673379e01ca7a213bbf65f8e163206cba7281c4fe5eae0866"
+    },
+    {
+      "path": "training/analysis/scale_comparison/max_iters_500_curve.csv",
+      "source_path": "reports/scale_comparison/max_iters_500_curve.csv",
+      "size_bytes": 20651,
+      "sha256": "3d42b3b93bd32a259fd72f9ee7ef44128f94bf8eb3d759e7e1ffe24713e61d4c"
+    },
+    {
+      "path": "training/analysis/scale_comparison/max_iters_500_episodes.csv",
+      "source_path": "reports/scale_comparison/max_iters_500_episodes.csv",
+      "size_bytes": 264,
+      "sha256": "428f7544a5501168f52e132cd02f9d0090faddb4f22c0778a1c5ce8c6b9e02d7"
+    },
+    {
+      "path": "training/analysis/scale_comparison/metrics.json",
+      "source_path": "reports/scale_comparison/metrics.json",
+      "size_bytes": 1479,
+      "sha256": "a282828e235428df77dff8567c349d71aecd08da5c5236a4a18739ec88e441cb"
+    },
+    {
+      "path": "assets/images/scale_comparison/tensorboard_comparison.png",
+      "source_path": "reports/scale_comparison/tensorboard_comparison.png",
+      "size_bytes": 140425,
+      "sha256": "5054c51e213f6e45b42845bd778a0cca1c358454adc6ebbc414592672856a3d4"
+    },
+    {
+      "path": "training/baseline/config.json",
+      "source_path": "logs/baseline/config.json",
+      "size_bytes": 1189,
+      "sha256": "821da662be291243b70ba2fe3a9e5ff63932cfdc31a75ae3d97e403c870a04a4"
+    },
+    {
+      "path": "training/baseline/curve_summary.json",
+      "source_path": "logs/baseline/curve_summary.json",
+      "size_bytes": 1124,
+      "sha256": "eacb1600c7b195a6af1c6031273fe635b809d3bc41e43e18acd473090aca61a3"
+    },
+    {
+      "path": "training/baseline/events.out.tfevents.1791924359.5a44d103e228.324.0",
+      "source_path": "logs/baseline/events.out.tfevents.1791924359.5a44d103e228.324.0",
+      "size_bytes": 985521,
+      "sha256": "173d09610e1ea5fd58865ae589579b6d20e810b2ec606001b06b980f6c7c9540"
+    },
+    {
+      "path": "training/baseline/inference_10.log",
+      "source_path": "logs/baseline/inference_10.log",
+      "size_bytes": 28411,
+      "sha256": "44d7a59fe627ca519cec8bf7cba9c48a7a1e792a0bf34b0664e347d19f708282"
+    },
+    {
+      "path": "assets/videos/baseline.mp4",
+      "source_path": "logs/baseline/inference_10.mp4",
+      "size_bytes": 1056234,
+      "sha256": "f68e1dc9f3623d97f52d8d81b202a4374a014c95fe76e5dc26b8a88187508000"
+    },
+    {
+      "path": "assets/images/baseline/inference_contact_sheet.jpg",
+      "source_path": "logs/baseline/inference_contact_sheet.jpg",
+      "size_bytes": 152489,
+      "sha256": "a3435e1a443883c9344ec553efed3d4fbf76a2e8f7ffcf1c6f0b947ea97c8620"
+    },
+    {
+      "path": "training/baseline/inference_episodes.csv",
+      "source_path": "logs/baseline/inference_episodes.csv",
+      "size_bytes": 328,
+      "sha256": "eaf6c011f2bbd6cea4da5a9f2aad841cbe01214840ebf2e9104418b9470238f3"
+    },
+    {
+      "path": "training/baseline/learning_curve.csv",
+      "source_path": "logs/baseline/learning_curve.csv",
+      "size_bytes": 41482,
+      "sha256": "ff71a77972871e1319726ea0893f481a77c4514e58b7ffeb123433a7ce3fed9a"
+    },
+    {
+      "path": "assets/images/baseline/learning_curve.png",
+      "source_path": "logs/baseline/learning_curve.png",
+      "size_bytes": 107867,
+      "sha256": "e36baa0f99b2713b24e1f92464b35b52f31ce4589ae8cde71b780876c04d4ae2"
+    },
+    {
+      "path": "training/baseline/model_1000.pt",
+      "source_path": "logs/baseline/model_1000.pt",
+      "size_bytes": 4799477,
+      "sha256": "556614b58f354065358a6a8955413d0f1b1852a5f5b5689c62ce2c685833f3ef"
+    },
+    {
+      "path": "training/baseline/provenance.json",
+      "source_path": "logs/baseline/provenance.json",
+      "size_bytes": 2333,
+      "sha256": "34205b579745d453a89df58aae36786f04260578bf5cab9d64d7677e41059201"
+    },
+    {
+      "path": "assets/images/baseline/tensorboard.png",
+      "source_path": "logs/baseline/tensorboard.png",
+      "size_bytes": 131316,
+      "sha256": "8d5ee6985da93d87f246065d601ce6e9f0ec09b7e7fc312e0b3da62c59052b54"
+    },
+    {
+      "path": "training/baseline/training_source.log",
+      "source_path": "logs/baseline/training_source.log",
+      "size_bytes": 1136589,
+      "sha256": "25129660be69d938d4cafbfe377f39e2a983d43a2abe0fb7c92d7f31d5863ee3"
+    },
+    {
+      "path": "training/max_iters_500/config.json",
+      "source_path": "logs/max_iters_500/config.json",
+      "size_bytes": 1188,
+      "sha256": "8d9e9a2a25d2c3dd0460cfa219484ccb2aee2deba7b855ef1abbad7c883db3ca"
+    },
+    {
+      "path": "training/max_iters_500/events.out.tfevents.1794768477.5a44d103e228.2132.0",
+      "source_path": "logs/max_iters_500/events.out.tfevents.1794768477.5a44d103e228.2132.0",
+      "size_bytes": 491046,
+      "sha256": "af13b2a68f5acc7d68ed589fc42534eb24a4548bd7e414856777f21668591fed"
+    },
+    {
+      "path": "training/max_iters_500/inference_10.log",
+      "source_path": "logs/max_iters_500/inference_10.log",
+      "size_bytes": 28419,
+      "sha256": "c5c2dbf29fcdd9c29129d2f8ce6a6c7d0cff881da7c61272c651fc316c90853e"
+    },
+    {
+      "path": "assets/videos/max_iters_500.mp4",
+      "source_path": "logs/max_iters_500/inference_10.mp4",
+      "size_bytes": 1123684,
+      "sha256": "c18024995f01ceb264ba60dae568bb5f86bfb1700e59a8b5f2e7ae30a9c57ec9"
+    },
+    {
+      "path": "assets/images/max_iters_500/inference_contact_sheet.jpg",
+      "source_path": "logs/max_iters_500/inference_contact_sheet.jpg",
+      "size_bytes": 152805,
+      "sha256": "ae83035a929cc38cda179c91aa45ad858f149557614a5f8262d6138f49517424"
+    },
+    {
+      "path": "training/max_iters_500/model_499.pt",
+      "source_path": "logs/max_iters_500/model_499.pt",
+      "size_bytes": 4799403,
+      "sha256": "86a006a743a08384bf2e832bbc49fec9a62efba32d508a57a8de48595e4e9d54"
+    },
+    {
+      "path": "training/max_iters_500/training.log",
+      "source_path": "logs/max_iters_500/training.log",
+      "size_bytes": 566878,
+      "sha256": "3ec963b6b1e30e8ffd794facb267e13191bada73a44952c9967be2f302c0796e"
+    },
+    {
+      "path": "training/box_target_strong/config.json",
+      "source_path": "logs/box_target_strong/config.json",
+      "size_bytes": 1189,
+      "sha256": "821da662be291243b70ba2fe3a9e5ff63932cfdc31a75ae3d97e403c870a04a4"
+    },
+    {
+      "path": "training/box_target_strong/config_capture.log",
+      "source_path": "logs/box_target_strong/config_capture.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "training/box_target_strong/env_config.json",
+      "source_path": "logs/box_target_strong/env_config.json",
+      "size_bytes": 329,
+      "sha256": "58e38b5d772098cef9b9dfbb9b3c6ecf710a2cdf7386c5f0cca9deb110e46a15"
+    },
+    {
+      "path": "training/box_target_strong/events.out.tfevents.1794769713.5a44d103e228.4634.0",
+      "source_path": "logs/box_target_strong/events.out.tfevents.1794769713.5a44d103e228.4634.0",
+      "size_bytes": 985279,
+      "sha256": "0379a7e5b7a98f9d3b1dd2bd1adf650b5d512b224a72e73f35cdc4b23a11a41d"
+    },
+    {
+      "path": "training/box_target_strong/experiment.json",
+      "source_path": "logs/box_target_strong/experiment.json",
+      "size_bytes": 941,
+      "sha256": "d20d78aa0535c956b2c5dd762438b731df57508b554e41576530800f03e313a0"
+    },
+    {
+      "path": "training/box_target_strong/inference_10.log",
+      "source_path": "logs/box_target_strong/inference_10.log",
+      "size_bytes": 28416,
+      "sha256": "88e4175888765b08758411bebfd88fff7e28dc086311bd31269b9224966244a6"
+    },
+    {
+      "path": "assets/videos/box_target_strong.mp4",
+      "source_path": "logs/box_target_strong/inference_10.mp4",
+      "size_bytes": 861975,
+      "sha256": "01089a2bba6b061f35e745f2542f74a2942daefc4290adc845ac40e4c816ebcf"
+    },
+    {
+      "path": "assets/images/box_target_strong/inference_contact_sheet.jpg",
+      "source_path": "logs/box_target_strong/inference_contact_sheet.jpg",
+      "size_bytes": 153372,
+      "sha256": "deddc803663a07f2eeeb231fcde2217f0e581f6481e8ca6e6e393f640af436a0"
+    },
+    {
+      "path": "training/box_target_strong/model_1000.pt",
+      "source_path": "logs/box_target_strong/model_1000.pt",
+      "size_bytes": 4799477,
+      "sha256": "7eb08ad41d14141ae229aa7d810807a32e4e23fed4cd96bd9d080761d7c0ef66"
+    },
+    {
+      "path": "training/box_target_strong/training.log",
+      "source_path": "logs/box_target_strong/training.log",
+      "size_bytes": 1132068,
+      "sha256": "854a6cdb646ed4e23fac31fd9c4884cbe78bd892fa25dc5463957ec49b14b573"
+    },
+    {
+      "path": "training/box_target_strong/train_snapshot.py",
+      "source_path": "logs/box_target_strong/train_snapshot.py",
+      "size_bytes": 5196,
+      "sha256": "49c90a4a9fa681e7fe77df4505954ab5b93e640656d147bd782a47e7b698eccd"
+    },
+    {
+      "path": "training/qpos_strong/config.json",
+      "source_path": "logs/qpos_strong/config.json",
+      "size_bytes": 1189,
+      "sha256": "821da662be291243b70ba2fe3a9e5ff63932cfdc31a75ae3d97e403c870a04a4"
+    },
+    {
+      "path": "training/qpos_strong/config_capture.log",
+      "source_path": "logs/qpos_strong/config_capture.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "training/qpos_strong/env_config.json",
+      "source_path": "logs/qpos_strong/env_config.json",
+      "size_bytes": 329,
+      "sha256": "f87a1e92a94d4c72a031f3f0061df48f8da79f5fa59b959b72fe1054a161c58c"
+    },
+    {
+      "path": "training/qpos_strong/events.out.tfevents.1794771301.5a44d103e228.5537.0",
+      "source_path": "logs/qpos_strong/events.out.tfevents.1794771301.5a44d103e228.5537.0",
+      "size_bytes": 985511,
+      "sha256": "13e0e11d35a67b3dec9ea725746c129114d857a1cbd1e8cfacf7a5709784a8ee"
+    },
+    {
+      "path": "training/qpos_strong/experiment.json",
+      "source_path": "logs/qpos_strong/experiment.json",
+      "size_bytes": 924,
+      "sha256": "21d790a84be04fd808e358ee0850e8e227b6c9e61aaf89be210a73deb8c03de3"
+    },
+    {
+      "path": "training/qpos_strong/inference_10.log",
+      "source_path": "logs/qpos_strong/inference_10.log",
+      "size_bytes": 28404,
+      "sha256": "45e61e55f1c9c9acfcd608a3df9bf11a0bcef475ba58b94f348b04653dd7e269"
+    },
+    {
+      "path": "assets/videos/qpos_strong.mp4",
+      "source_path": "logs/qpos_strong/inference_10.mp4",
+      "size_bytes": 384969,
+      "sha256": "49016c9c5bb350d3b963409b4ca42218cea8892bd284206a87bcd8630a0adf47"
+    },
+    {
+      "path": "assets/images/qpos_strong/inference_contact_sheet.jpg",
+      "source_path": "logs/qpos_strong/inference_contact_sheet.jpg",
+      "size_bytes": 153376,
+      "sha256": "ad9e46725c67f3979ecaeaf571f062eee24b945ff090360dfbdd2a24f3724bf1"
+    },
+    {
+      "path": "training/qpos_strong/model_1000.pt",
+      "source_path": "logs/qpos_strong/model_1000.pt",
+      "size_bytes": 4799477,
+      "sha256": "c0c6a3ede144de1ba8e7c594c830d9bdb70e8f2554a5690a33d6ab42364f601c"
+    },
+    {
+      "path": "training/qpos_strong/training.log",
+      "source_path": "logs/qpos_strong/training.log",
+      "size_bytes": 1129859,
+      "sha256": "be3b20d76922b2af7d661e978a174208a369671c0084a86a21d46ced14e1ad11"
+    },
+    {
+      "path": "training/qpos_strong/train_snapshot.py",
+      "source_path": "logs/qpos_strong/train_snapshot.py",
+      "size_bytes": 5203,
+      "sha256": "13a876ffc13caa6bfe7eba1bbae919290b40275167745cdaa7046cbdc5926890"
+    },
+    {
+      "path": "training/box_target_zero/config.json",
+      "source_path": "logs/box_target_zero/config.json",
+      "size_bytes": 1189,
+      "sha256": "821da662be291243b70ba2fe3a9e5ff63932cfdc31a75ae3d97e403c870a04a4"
+    },
+    {
+      "path": "training/box_target_zero/config_capture.log",
+      "source_path": "logs/box_target_zero/config_capture.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "training/box_target_zero/env_config.json",
+      "source_path": "logs/box_target_zero/env_config.json",
+      "size_bytes": 328,
+      "sha256": "8219bba584b1ce8982c33e7bed281184db27fddf67f954c41415e1f5dbf23939"
+    },
+    {
+      "path": "training/box_target_zero/events.out.tfevents.1794859813.5a44d103e228.122.0",
+      "source_path": "logs/box_target_zero/events.out.tfevents.1794859813.5a44d103e228.122.0",
+      "size_bytes": 985533,
+      "sha256": "3404c87a323ff7491f70aa749b894912938be701204e1278483b57cd02128d4b"
+    },
+    {
+      "path": "training/box_target_zero/experiment.json",
+      "source_path": "logs/box_target_zero/experiment.json",
+      "size_bytes": 1229,
+      "sha256": "e947d8478c6dc06a9b8f1a597ded78350fc90c0ddc5fe547219c100261dc2f5a"
+    },
+    {
+      "path": "training/box_target_zero/inference_10.log",
+      "source_path": "logs/box_target_zero/inference_10.log",
+      "size_bytes": 28412,
+      "sha256": "3b55dd54d5340713f0e4772b5aad49f99ff64eeb5225c5f65571e5f66c453ca1"
+    },
+    {
+      "path": "assets/videos/box_target_zero.mp4",
+      "source_path": "logs/box_target_zero/inference_10.mp4",
+      "size_bytes": 934465,
+      "sha256": "55623d60b168b7a6b30c2694e97a537ab5bb04a6dadb4b62781bcdb3e941c093"
+    },
+    {
+      "path": "assets/images/box_target_zero/inference_contact_sheet.jpg",
+      "source_path": "logs/box_target_zero/inference_contact_sheet.jpg",
+      "size_bytes": 153216,
+      "sha256": "fe6486a2088824202cc4b2edf6d05199b48d1757333016cb996c432b5188893c"
+    },
+    {
+      "path": "training/box_target_zero/model_1000.pt",
+      "source_path": "logs/box_target_zero/model_1000.pt",
+      "size_bytes": 4799477,
+      "sha256": "cd81ea711030d1aa52d9abe6ef852ff4731c62d3905d3fd91e763900807e72cf"
+    },
+    {
+      "path": "training/box_target_zero/training.log",
+      "source_path": "logs/box_target_zero/training.log",
+      "size_bytes": 1130167,
+      "sha256": "de25db5209acd057de4e4bd7754bd15b6af04b24d31c2a42eb1a48e1f4e8f44f"
+    },
+    {
+      "path": "training/box_target_zero/train_snapshot.py",
+      "source_path": "logs/box_target_zero/train_snapshot.py",
+      "size_bytes": 5195,
+      "sha256": "1372980732b22edbecd7ebaa61ae69b720b80be3cba7291db8a7d1b49809ea61"
+    }
+  ]
+}

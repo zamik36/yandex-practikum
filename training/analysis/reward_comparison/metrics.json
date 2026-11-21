@@ -1,0 +1,72 @@
+{
+  "baseline": {
+    "final_iteration": 1000,
+    "final_mean_reward": 1373.4681396484375,
+    "training_seconds": 1405,
+    "successes": 10,
+    "episodes": 10,
+    "inference_mean_reward_default_weights": 1512.998,
+    "last50_mean": 1385.8005810546874,
+    "previous50_mean": 1387.602783203125,
+    "last50_std": 16.709295884328377,
+    "max_final_distance_m_rounded": 0.033,
+    "mean_final_distance_m_rounded": 0.010700000000000001,
+    "component_last50_means": {
+      "Episode/box_target": 0.6790530920028687,
+      "Episode/gripper_box": 0.8805882704257965,
+      "Episode/no_floor_collision": 0.987227064371109,
+      "Episode/out_of_bounds": 1.4892578356011655e-05,
+      "Episode/robot_target_qpos": 0.39795478522777555
+    }
+  },
+  "box_target_strong": {
+    "final_iteration": 1000,
+    "final_mean_reward": 1004.0474853515625,
+    "training_seconds": 1454,
+    "successes": 0,
+    "episodes": 10,
+    "inference_mean_reward_default_weights": 688.665,
+    "last50_mean": 998.7657678222656,
+    "previous50_mean": 989.1757958984375,
+    "last50_std": 29.706157903409142,
+    "max_final_distance_m_rounded": 0.436,
+    "mean_final_distance_m_rounded": 0.368,
+    "component_last50_means": {
+      "Episode/box_target": 0.07129107460379601,
+      "Episode/gripper_box": 0.8698581540584565,
+      "Episode/no_floor_collision": 0.9886257433891297,
+      "Episode/out_of_bounds": 2.441406286379788e-07,
+      "Episode/robot_target_qpos": 0.28945676624774935
+    },
+    "changed_weight": {
+      "box_target": 40.0
+    },
+    "reward_delta_percent_vs_baseline": -26.89692200588173,
+    "sr_delta_percentage_points": -100
+  },
+  "qpos_strong": {
+    "final_iteration": 1000,
+    "final_mean_reward": 4533.5927734375,
+    "training_seconds": 1308,
+    "successes": 0,
+    "episodes": 10,
+    "inference_mean_reward_default_weights": 106.795,
+    "last50_mean": 4534.105556640625,
+    "previous50_mean": 4534.1493359375,
+    "last50_std": 0.3650471310690771,
+    "max_final_distance_m_rounded": 0.436,
+    "mean_final_distance_m_rounded": 0.368,
+    "component_last50_means": {
+      "Episode/box_target": 0.00015637379750842227,
+      "Episode/gripper_box": 0.04171276263892651,
+      "Episode/no_floor_collision": 1.0,
+      "Episode/out_of_bounds": 0.0,
+      "Episode/robot_target_qpos": 0.9937650370597839
+    },
+    "changed_weight": {
+      "robot_target_qpos": 30.0
+    },
+    "reward_delta_percent_vs_baseline": 230.08357766478298,
+    "sr_delta_percentage_points": -100
+  }
+}
