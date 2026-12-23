@@ -1,0 +1,51 @@
+﻿episode;episode_seed;bc_1k;bc_1k_steps;bc_10k;bc_10k_steps;rl_expert;rl_expert_steps
+1;1303213504;success;67;success;56;success;26
+2;648491356;success;453;success;117;success;76
+3;118207333;success;111;success;63;success;27
+4;2129740257;cube dropped after lift;600;success;61;success;535
+5;511579848;cube dropped after lift;600;success;23;success;21
+6;922722529;cube dropped after lift;600;success;439;success;224
+7;599927259;success;249;success;97;success;77
+8;386407839;success;158;success;87;cube not lifted;600
+9;390521049;success;29;success;28;success;28
+10;804619187;success;31;success;28;success;24
+11;1426898448;cube dropped after lift;600;success;63;success;26
+12;254654445;cube dropped after lift;600;success;29;success;27
+13;1835587189;success;113;target not reached;600;success;26
+14;1099784968;success;26;success;76;success;25
+15;233585288;success;169;success;91;success;23
+16;772563120;success;286;success;130;success;127
+17;550299205;success;213;success;132;success;58
+18;1045734978;success;53;success;29;success;28
+19;847796235;cube dropped after lift;600;success;98;success;29
+20;2117402635;success;319;success;83;success;32
+21;1245324437;success;22;success;21;success;21
+22;2044257239;success;61;success;59;success;27
+23;566464740;cube dropped after lift;600;success;29;success;24
+24;45667066;cube dropped after lift;600;success;119;success;130
+25;1472187878;cube dropped after lift;600;success;153;success;83
+26;1046578482;cube dropped after lift;600;success;23;success;23
+27;865691966;cube not lifted;600;success;28;success;28
+28;86866247;success;159;success;248;success;24
+29;890450790;success;468;success;155;success;112
+30;531089297;success;26;success;27;success;27
+31;143448766;success;43;success;101;success;28
+32;1627961829;success;103;success;44;success;20
+33;1757715571;success;54;success;28;success;27
+34;158804326;success;29;cube dropped after lift;600;success;23
+35;1740151796;cube dropped after lift;600;success;114;success;63
+36;1784518187;cube dropped after lift;600;success;77;success;77
+37;1118561824;cube dropped after lift;600;success;117;success;23
+38;513479273;success;172;cube dropped after lift;600;success;18
+39;2034776708;cube dropped after lift;600;target not reached;600;success;23
+40;1355844109;success;26;success;25;success;25
+41;1231448363;cube dropped after lift;600;success;121;success;30
+42;1023174740;success;127;success;64;success;91
+43;1079293000;cube not lifted;600;success;26;success;26
+44;1741413351;cube dropped after lift;600;success;63;success;206
+45;416998126;cube dropped after lift;600;success;473;success;31
+46;513071387;cube dropped after lift;600;success;62;success;89
+47;1771063218;success;391;success;111;success;57
+48;2020134935;success;144;success;29;success;27
+49;1209630132;cube dropped after lift;600;success;60;success;39
+50;734566484;success;23;cube dropped after lift;600;success;20

@@ -1,0 +1,92 @@
+[collect_data] Checkpoint: checkpoints/rl_expert.pt | format: lerobot | seed: 42 | device: cuda
+Map:   0%|          | 0/28 [00:00<?, ? examples/s]Map: 100%|██████████| 28/28 [00:00<00:00, 4136.83 examples/s]
+[libx264 @ 0x5ea331a29540] frame I:14    Avg QP:29.79  size:   462
+[libx264 @ 0x5ea331a29540] frame P:14    Avg QP:34.98  size:   132
+[libx264 @ 0x5ea331a29540] mb I  I16..4: 25.6% 17.7% 56.7%
+[libx264 @ 0x5ea331a29540] mb P  I16..4:  5.2%  3.0%  3.4%  P16..4: 40.1% 16.3%  7.1%  0.0%  0.0%    skip:25.0%
+[libx264 @ 0x5ea331a29540] 8x8 transform intra:18.5% inter:41.3%
+[libx264 @ 0x5ea331a29540] coded y,uvDC,uvAC intra: 36.5% 89.0% 46.8% inter: 7.8% 11.7% 1.8%
+[libx264 @ 0x5ea331a29540] i16 v,h,dc,p: 54% 24% 19%  3%
+[libx264 @ 0x5ea331a29540] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 34% 25% 27%  5%  1%  2%  1%  1%  4%
+[libx264 @ 0x5ea331a29540] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 47% 17% 21%  2%  1%  6%  1%  3%  2%
+[libx264 @ 0x5ea331a29540] i8c dc,h,v,p: 50% 16% 31%  2%
+[libx264 @ 0x5ea331a29540] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5ea331a29540] kb/s:47.53
+Map:   0%|          | 0/163 [00:00<?, ? examples/s]Map: 100%|██████████| 163/163 [00:00<00:00, 5257.60 examples/s]
+[libx264 @ 0x5ea33cc88400] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x5ea33cc88400] profile High, level 1.0, 4:2:0, 8-bit
+[libx264 @ 0x5ea33cc88400] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=1 b_pyramid=0 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=2 keyint_min=1 scenecut=40 intra_refresh=0 rc_lookahead=2 rc=crf mbtree=1 crf=30.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+[libx264 @ 0x5ea33cc88400] frame I:82    Avg QP:29.12  size:   488
+[libx264 @ 0x5ea33cc88400] frame P:81    Avg QP:34.33  size:   150
+[libx264 @ 0x5ea33cc88400] mb I  I16..4: 26.9% 18.3% 54.8%
+[libx264 @ 0x5ea33cc88400] mb P  I16..4:  5.0%  5.4%  5.0%  P16..4: 34.6% 20.6%  6.3%  0.0%  0.0%    skip:23.2%
+[libx264 @ 0x5ea33cc88400] 8x8 transform intra:20.5% inter:39.6%
+[libx264 @ 0x5ea33cc88400] coded y,uvDC,uvAC intra: 36.9% 86.5% 43.7% inter: 9.2% 14.1% 3.4%
+[libx264 @ 0x5ea33cc88400] i16 v,h,dc,p: 53% 18% 26%  3%
+[libx264 @ 0x5ea33cc88400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 19% 37%  4%  1%  3%  2%  2%  3%
+[libx264 @ 0x5ea33cc88400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 44% 19% 21%  2%  1%  5%  2%  3%  2%
+[libx264 @ 0x5ea33cc88400] i8c dc,h,v,p: 49% 19% 29%  3%
+[libx264 @ 0x5ea33cc88400] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5ea33cc88400] kb/s:51.24
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea333364bc0] Auto-inserting h264_mp4toannexb bitstream filter
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea332f33100] Auto-inserting h264_mp4toannexb bitstream filter
+[mp4 @ 0x5ea33cc855c0] Starting second pass: moving the moov atom to the beginning of the file
+Map:   0%|          | 0/21 [00:00<?, ? examples/s]Map: 100%|██████████| 21/21 [00:00<00:00, 3005.85 examples/s]
+[libx264 @ 0x5ea3328b4a80] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x5ea3328b4a80] profile High, level 1.0, 4:2:0, 8-bit
+[libx264 @ 0x5ea3328b4a80] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=1 b_pyramid=0 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=2 keyint_min=1 scenecut=40 intra_refresh=0 rc_lookahead=2 rc=crf mbtree=1 crf=30.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+[libx264 @ 0x5ea3328b4a80] frame I:11    Avg QP:29.55  size:   451
+[libx264 @ 0x5ea3328b4a80] frame P:10    Avg QP:33.71  size:   136
+[libx264 @ 0x5ea3328b4a80] mb I  I16..4: 31.3% 12.1% 56.6%
+[libx264 @ 0x5ea3328b4a80] mb P  I16..4:  4.7%  3.1%  2.5%  P16..4: 37.2% 21.9%  6.1%  0.0%  0.0%    skip:24.4%
+[libx264 @ 0x5ea3328b4a80] 8x8 transform intra:13.6% inter:55.2%
+[libx264 @ 0x5ea3328b4a80] coded y,uvDC,uvAC intra: 32.9% 85.5% 46.7% inter: 7.4% 13.6% 5.3%
+[libx264 @ 0x5ea3328b4a80] i16 v,h,dc,p: 53% 22% 23%  1%
+[libx264 @ 0x5ea3328b4a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 25% 31%  4%  2%  5%  0%  2%  5%
+[libx264 @ 0x5ea3328b4a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 47% 17% 22%  2%  1%  5%  1%  2%  2%
+[libx264 @ 0x5ea3328b4a80] i8c dc,h,v,p: 48% 20% 28%  4%
+[libx264 @ 0x5ea3328b4a80] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5ea3328b4a80] kb/s:48.17
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea332e42c00] Auto-inserting h264_mp4toannexb bitstream filter
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea332e42c00] Auto-inserting h264_mp4toannexb bitstream filter
+[mp4 @ 0x5ea3321c3840] Starting second pass: moving the moov atom to the beginning of the file
+Map:   0%|          | 0/27 [00:00<?, ? examples/s]Map: 100%|██████████| 27/27 [00:00<00:00, 4165.91 examples/s]
+[libx264 @ 0x5ea332581b40] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x5ea332581b40] profile High, level 1.0, 4:2:0, 8-bit
+[libx264 @ 0x5ea332581b40] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=1 b_pyramid=0 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=2 keyint_min=1 scenecut=40 intra_refresh=0 rc_lookahead=2 rc=crf mbtree=1 crf=30.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+[libx264 @ 0x5ea332581b40] frame I:14    Avg QP:29.86  size:   477
+[libx264 @ 0x5ea332581b40] frame P:13    Avg QP:35.35  size:   127
+[libx264 @ 0x5ea332581b40] mb I  I16..4: 25.2% 19.6% 55.2%
+[libx264 @ 0x5ea332581b40] mb P  I16..4:  3.4%  3.2%  2.1%  P16..4: 41.2% 22.4%  4.7%  0.0%  0.0%    skip:22.9%
+[libx264 @ 0x5ea332581b40] 8x8 transform intra:20.9% inter:37.1%
+[libx264 @ 0x5ea332581b40] coded y,uvDC,uvAC intra: 37.4% 89.7% 46.6% inter: 7.7% 12.4% 3.3%
+[libx264 @ 0x5ea332581b40] i16 v,h,dc,p: 57% 22% 17%  4%
+[libx264 @ 0x5ea332581b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 21% 36%  6%  1%  4%  1%  2%  4%
+[libx264 @ 0x5ea332581b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 45% 20% 20%  2%  2%  5%  1%  3%  2%
+[libx264 @ 0x5ea332581b40] i8c dc,h,v,p: 49% 18% 31%  1%
+[libx264 @ 0x5ea332581b40] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5ea332581b40] kb/s:49.38
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea3321437c0] Auto-inserting h264_mp4toannexb bitstream filter
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea3321437c0] Auto-inserting h264_mp4toannexb bitstream filter
+[mp4 @ 0x5ea332f74680] Starting second pass: moving the moov atom to the beginning of the file
+Map:   0%|          | 0/22 [00:00<?, ? examples/s]Map: 100%|██████████| 22/22 [00:00<00:00, 4137.51 examples/s]
+[libx264 @ 0x5ea3328b4a80] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x5ea3328b4a80] profile High, level 1.0, 4:2:0, 8-bit
+[libx264 @ 0x5ea3328b4a80] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=1 b_pyramid=0 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=2 keyint_min=1 scenecut=40 intra_refresh=0 rc_lookahead=2 rc=crf mbtree=1 crf=30.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+[libx264 @ 0x5ea3328b4a80] frame I:11    Avg QP:30.40  size:   472
+[libx264 @ 0x5ea3328b4a80] frame P:11    Avg QP:33.92  size:   142
+[libx264 @ 0x5ea3328b4a80] mb I  I16..4: 27.3% 14.4% 58.3%
+[libx264 @ 0x5ea3328b4a80] mb P  I16..4:  6.3%  5.3%  4.0%  P16..4: 36.9% 21.0%  4.3%  0.0%  0.0%    skip:22.2%
+[libx264 @ 0x5ea3328b4a80] 8x8 transform intra:17.0% inter:35.6%
+[libx264 @ 0x5ea3328b4a80] coded y,uvDC,uvAC intra: 34.0% 84.9% 42.6% inter: 7.8% 13.5% 3.6%
+[libx264 @ 0x5ea3328b4a80] i16 v,h,dc,p: 47% 20% 30%  2%
+[libx264 @ 0x5ea3328b4a80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 20% 42%  4%  0%  2%  2%  1%  4%
+[libx264 @ 0x5ea3328b4a80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 46% 21% 22%  2%  1%  3%  2%  3%  1%
+[libx264 @ 0x5ea3328b4a80] i8c dc,h,v,p: 47% 21% 30%  2%
+[libx264 @ 0x5ea3328b4a80] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5ea3328b4a80] kb/s:49.11
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea33257b440] Auto-inserting h264_mp4toannexb bitstream filter
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ea331e8dd40] Auto-inserting h264_mp4toannexb bitstream filter
+[mp4 @ 0x5ea332140400] Starting second pass: moving the moov atom to the beginning of the file
+[collect_data] Episode 5/5 saved | attempts: 5 | SR: 100.0% | avg_len: 52
+[collect_data] Done. Saved 5 episodes (lerobot) to dataset/test_5/ за 19s

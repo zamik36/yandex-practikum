@@ -1,0 +1,6 @@
+/logs/*/checkpoints/
+/dataset/train_1k/
+/dataset/train_10k/
+/dataset/eval/
+*.zip
+.pytest_cache/

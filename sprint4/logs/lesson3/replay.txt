@@ -1,0 +1,2 @@
+manual steps 93 success True height_m 0.5301526449872477 distance_m 0.04733504363147224 max_frame_mae 0.0
+demo steps 28 success True height_m 0.5449059310018868 distance_m 0.02600797505119286 max_frame_mae 0.0

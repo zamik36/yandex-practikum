@@ -1,0 +1,37 @@
+{
+  "name": "test_5",
+  "episodes": 5,
+  "frames": 261,
+  "fps": 20,
+  "mp4_frames": 261,
+  "parquet_rows": 261,
+  "decoded_samples": 261,
+  "min_steps": 21,
+  "max_steps": 163,
+  "keys": [
+    "observation.images.front",
+    "observation.state",
+    "action",
+    "timestamp",
+    "frame_index",
+    "episode_index",
+    "index",
+    "task_index",
+    "task"
+  ],
+  "image_shape": [
+    3,
+    84,
+    84
+  ],
+  "action_shape": [
+    8
+  ],
+  "lengths": [
+    28,
+    163,
+    21,
+    27,
+    22
+  ]
+}

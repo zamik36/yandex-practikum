@@ -1,0 +1,5 @@
+﻿dataset;seed;target_episodes;actual_episodes;frames;fps;status
+train_1k;42;1000;1000;44670;20;OK
+eval;100;200;200;9299;20;OK
+train_10k;43;10000;10000;456149;20;OK
+test_5;42;5;5;261;20;OK

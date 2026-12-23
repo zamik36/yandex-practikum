@@ -1,0 +1,26 @@
+{
+  "replay": {
+    "eval": {
+      "seed": 100,
+      "matched": 200,
+      "last_draw": 204,
+      "max_error": 2.862885594367981e-06
+    },
+    "train_1k": {
+      "seed": 42,
+      "matched": 1000,
+      "last_draw": 1011,
+      "max_error": 3.3313408493995667e-06
+    },
+    "train_10k": {
+      "seed": 43,
+      "matched": 10000,
+      "last_draw": 10057,
+      "max_error": 4.41819429397583e-06
+    }
+  },
+  "overlaps_with_eval": {
+    "train_1k": 0,
+    "train_10k": 0
+  }
+}

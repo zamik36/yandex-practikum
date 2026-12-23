@@ -1,0 +1,6 @@
+{
+  "parquet_identical": true,
+  "frames": 9299,
+  "identical_frames": 0,
+  "pixel_mae_255": 3.8288725047199454
+}

@@ -1,4 +1,12 @@
-# Практика 2 — Physical AI
+# Physical AI · Яндекс Практикум
+
+## Спринт 4 · Практика 3
+
+**[Итоговый отчёт](sprint4/RESULTS.md)** · [Код и инструкция по запуску](sprint4/) · [Таблица Excel](sprint4/logs/lesson6/rollout_results.xlsx) · [Чекпоинты и датасеты](https://github.com/zamik36/yandex-practikum/releases/tag/sprint4)
+
+Franka Panda учится переносить куб по изображению с камеры. В MuJoCo две BC-модели и опорная RL-политика прошли по 50 эпизодов с одинаковыми стартовыми условиями.
+
+## Практика 2 — Physical AI
 
 Результаты экспериментов с обучением робота Franka Panda для задачи PandaPickCube: перенос куба к целевой позиции.
 

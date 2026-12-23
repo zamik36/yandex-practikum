@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практика 3 · Оценка в MuJoCo</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,#132c43);font:14px var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto}
+#plot{display:grid;row-gap:14px}
+header,#legend,.row,.k,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.row{margin-bottom:5px}
+strong{font-size:15px}
+#legend{gap:6px 15px;justify-content:flex-start;font-size:12px;margin:12px 0}
+#legend span{display:inline-flex;gap:5px;align-items:center}
+i{border-radius:2px;display:inline-block;width:10px;height:10px}
+.c0{background:var(--success,#148476)}.c1{background:var(--warning,#d98309)}.c2{background:var(--destructive,#cf4444)}.c3{background:var(--chart-1,#496ce9)}
+.strip{display:grid;grid-template-columns:repeat(50,minmax(0,1fr));gap:2px;height:22px}
+.strip b{display:block;height:22px;border-radius:2px;cursor:pointer}
+.strip b.active{outline:2px solid currentColor;outline-offset:1px;z-index:1}
+#episode{flex:1;min-width:120px;accent-color:var(--primary,#13559c)}
+footer{border-top:1px solid var(--border,#ccd5de);padding-top:12px}
+#out{margin-top:8px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;font-size:13px}
+#out div{line-height:1.55}
+.small{color:var(--muted-foreground,#4a6573);font-size:12px}
+#out b{display:block}
+@media(max-width:470px){.strip{gap:1px}.strip b{border-radius:1px}#out{grid-template-columns:1fr;gap:4px}#out b{display:inline-block;width:82px}#out br{display:none}.small{font-size:11px}}
+</style>
+<main>
+<section id="plot" aria-label="Результаты 50 эпизодов в одном порядке для каждой модели"></section>
+<div id="legend"></div>
+<footer><span id="label"></span><input aria-label="Выбрать эпизод" type="range" min="1" max="50" value="39" id="episode"></footer>
+<div id="out"></div>
+</main>
+<script>
+const data=[["1","1303213504","success","67","success","56","success","26"],["2","648491356","success","453","success","117","success","76"],["3","118207333","success","111","success","63","success","27"],["4","2129740257","cube dropped after lift","600","success","61","success","535"],["5","511579848","cube dropped after lift","600","success","23","success","21"],["6","922722529","cube dropped after lift","600","success","439","success","224"],["7","599927259","success","249","success","97","success","77"],["8","386407839","success","158","success","87","cube not lifted","600"],["9","390521049","success","29","success","28","success","28"],["10","804619187","success","31","success","28","success","24"],["11","1426898448","cube dropped after lift","600","success","63","success","26"],["12","254654445","cube dropped after lift","600","success","29","success","27"],["13","1835587189","success","113","target not reached","600","success","26"],["14","1099784968","success","26","success","76","success","25"],["15","233585288","success","169","success","91","success","23"],["16","772563120","success","286","success","130","success","127"],["17","550299205","success","213","success","132","success","58"],["18","1045734978","success","53","success","29","success","28"],["19","847796235","cube dropped after lift","600","success","98","success","29"],["20","2117402635","success","319","success","83","success","32"],["21","1245324437","success","22","success","21","success","21"],["22","2044257239","success","61","success","59","success","27"],["23","566464740","cube dropped after lift","600","success","29","success","24"],["24","45667066","cube dropped after lift","600","success","119","success","130"],["25","1472187878","cube dropped after lift","600","success","153","success","83"],["26","1046578482","cube dropped after lift","600","success","23","success","23"],["27","865691966","cube not lifted","600","success","28","success","28"],["28","86866247","success","159","success","248","success","24"],["29","890450790","success","468","success","155","success","112"],["30","531089297","success","26","success","27","success","27"],["31","143448766","success","43","success","101","success","28"],["32","1627961829","success","103","success","44","success","20"],["33","1757715571","success","54","success","28","success","27"],["34","158804326","success","29","cube dropped after lift","600","success","23"],["35","1740151796","cube dropped after lift","600","success","114","success","63"],["36","1784518187","cube dropped after lift","600","success","77","success","77"],["37","1118561824","cube dropped after lift","600","success","117","success","23"],["38","513479273","success","172","cube dropped after lift","600","success","18"],["39","2034776708","cube dropped after lift","600","target not reached","600","success","23"],["40","1355844109","success","26","success","25","success","25"],["41","1231448363","cube dropped after lift","600","success","121","success","30"],["42","1023174740","success","127","success","64","success","91"],["43","1079293000","cube not lifted","600","success","26","success","26"],["44","1741413351","cube dropped after lift","600","success","63","success","206"],["45","416998126","cube dropped after lift","600","success","473","success","31"],["46","513071387","cube dropped after lift","600","success","62","success","89"],["47","1771063218","success","391","success","111","success","57"],["48","2020134935","success","144","success","29","success","27"],["49","1209630132","cube dropped after lift","600","success","60","success","39"],["50","734566484","success","23","cube dropped after lift","600","success","20"]], $=id=>document.getElementById(id);
+const names=['bc_1k','bc_10k','RL expert'], labels=['Успех','Куб не поднят','Куб упал после подъёма','Цель не достигнута'];
+const statuses=['success','cube not lifted','cube dropped after lift','target not reached'];
+const get=(i,j)=>statuses.indexOf(data[i][2+j*2]);
+const blocks=[];
+names.forEach((name,j)=>{
+ const row=document.createElement('div'), wins=data.filter((_,i)=>get(i,j)===0).length;
+ row.innerHTML='<div class="row"><strong>'+name+'</strong><span>'+wins+'/50 · <b>'+2*wins+'%</b></span></div>';
+ const strip=document.createElement('div');strip.className='strip';blocks.push([]);
+ data.forEach((r,i)=>{
+  const box=document.createElement('b'),k=get(i,j);
+  box.className='c'+k;box.title='Эпизод '+(i+1)+' · '+name+' · '+labels[k]+' · '+r[3+j*2]+' шаг.';
+  box.onpointerenter=box.onclick=()=>{$('episode').value=i+1;show()};
+  blocks[j].push(box);strip.append(box)
+ });
+ row.append(strip);$('plot').append(row)
+});
+$('legend').innerHTML=labels.map((v,k)=>'<span><i class="c'+k+'"></i>'+v+'</span>').join('');
+function show(){
+ const n=+$('episode').value,i=n-1;
+ $('label').textContent='Эпизод '+n+' из 50';
+ $('out').innerHTML=names.map((name,j)=>{
+   blocks[j].forEach((b,k)=>b.classList.toggle('active',k===i));
+   return '<div><b>'+name+'</b>'+labels[get(i,j)]+' <span class="small">· '+data[i][3+j*2]+' шаг.</span></div>'
+ }).join('')
+}
+$('episode').oninput=show;show()
+</script>
+</html>

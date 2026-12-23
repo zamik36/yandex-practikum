@@ -1,0 +1,4 @@
+assets/*.obj binary linguist-vendored
+assets/*.stl binary linguist-vendored
+logs/**/*.csv whitespace=cr-at-eol
+logs/lesson3/replay.txt whitespace=cr-at-eol

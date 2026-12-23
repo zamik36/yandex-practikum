@@ -1,0 +1,30 @@
+{
+  "name": "train_1k",
+  "episodes": 1000,
+  "frames": 44670,
+  "fps": 20,
+  "mp4_frames": 44670,
+  "parquet_rows": 44670,
+  "decoded_samples": 11,
+  "min_steps": 15,
+  "max_steps": 541,
+  "keys": [
+    "observation.images.front",
+    "observation.state",
+    "action",
+    "timestamp",
+    "frame_index",
+    "episode_index",
+    "index",
+    "task_index",
+    "task"
+  ],
+  "image_shape": [
+    3,
+    84,
+    84
+  ],
+  "action_shape": [
+    8
+  ]
+}
